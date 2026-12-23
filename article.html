@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<article class="card"><small>{{a.category}} • {{a.created_at}}</small><h2>{{a.title}}</h2><div class="body">{{a.body}}</div><h3>Sources</h3><ul>{% for u in sources %}<li><a href="{{u}}" target="_blank" rel="noopener noreferrer">{{u}}</a></li>{% endfor %}</ul></article>{% endblock %}
